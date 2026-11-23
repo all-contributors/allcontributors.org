@@ -23,7 +23,8 @@
     "prepare": "simple-git-hooks",
     "preview": "astro preview",
     "start": "astro dev",
-    "sync": "astro sync"
+    "sync": "astro sync",
+    "test": "vitest"
   },
   "simple-git-hooks": {
     "pre-commit": "pnpm lint-staged"
@@ -58,6 +59,7 @@
     "@crowdin/cli": "5.6.1",
     "@eslint/js": "10.0.1",
     "@eslint/markdown": "9.0.0",
+    "@vitest/eslint-plugin": "1.6.28",
     "commitizen": "6.0.0",
     "cz-conventional-changelog": "6.1.1",
     "eslint": "10.16.0",
@@ -71,7 +73,8 @@
     "oxfmt": "0.82.0",
     "simple-git-hooks": "2.14.0",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.75.0"
+    "typescript-eslint": "8.75.0",
+    "vitest": "5.1.0"
   },
   "packageManager": "pnpm@12.28.0"
 }
