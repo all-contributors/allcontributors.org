@@ -1,96 +1,25 @@
 ---
 title: Contributing Guidelines
-description: This page describes the contributing guidelines that we will enforce through the Code of Conduct in all of the ALl Contributors projects and infrastructure.
+description: How to contribute to All Contributors projects, including our AI contribution policy, pull request process and commit conventions. We enforce these guidelines through the Code of Conduct.
+sidebar:
+  label: Contributing
 ---
 
 import GitHubBadges from '@/components/GitHubBadges.astro';
 
-All Contributors is maintained by volunteers, and help of every size is welcome, from fixing a typo to reviewing a feature. This page helps you find where to start. Everyone who takes part is expected to follow the [code of conduct](/en/project/contributing/code-of-conduct).
+All Contributors is maintained by volunteers. We welcome contributions from everyone, whether it's fixing a typo, reviewing a feature or addressing a bug. This page explains how to contribute and what we expect.
 
-## Ways to help
+Everyone who contributes is expected to follow our [code of conduct](/en/project/contributing/code-of-conduct).
 
-## AI contribution policy
+## How you can help
 
-:::note
-**tl;dr**
+We welcome and accept all different types of contributions. Pick the contribution types that best fits your interests and skills:
 
-* We embrace your use of AI tools to  write code, support docs, or explore ideas
-* We require you to understand your code, documentation and other contributions and be able to explain them in your own words
-* We require you to write comments, issues, and pull request descriptions and to communicate with us directly, in your own voice
-* We require you to open pull requests and issues
-<i'm not sure what co-authoring looks like if the user writes the first comment!>AI agents may not open issues or pull requests, or talk to us directly
-* Do not use our project to train AI agents
-* Keep contributions small, focused, and tied to an existing issue
-* Open one pull request at a time and use our issue and pull request templates
-:::
-
-This project **welcomes the thoughtful use of AI tools** when contributing. We
-have found that low-quality AI-generated content takes maintainers more time to
-read, understand, and respond to. To keep reviews sustainable, we ask all
-contributors to follow the principles below.
-
-### 1. Communicate in your own voice
-
-When we read a comment, issue, or pull request from you, we want to know we are
-reading your words. We value clear, human communication over perfect grammar or
-spelling. Please:
-
-* Write all comments, issues, and pull request descriptions yourself
-* Avoid pasting AI-generated summaries that don't reflect your own
-  understanding of what you are contributing
-
-### 2. Understand what you submit
-
-Many of us use AI in our open source work, and we support using it to
-understand our projects, generate code and docs, and explore ideas. However,
-**you must understand what the AI tool produced and be able to describe it
-before you submit it to us.** Contributions should reflect your own reasoning
-and problem solving.
-
-### 3. Keep contributions focused and easy to review
-
-* **Start with an issue.** Every pull request must address an open issue. If
-  one doesn't exist, open an issue first and wait for maintainer feedback.
-* **Scope tightly.** Each pull request should do one thing so that it is easy
-  for us to review.
-* **Don't batch.** Do not open multiple issues or pull requests at once.
-* **One pull request at a time.** Please have no more than one open pull
-  request. Once it is merged or closed, you can open another. If you are a
-  regular contributor, a maintainer may agree to a higher limit.
-* **Use our templates.** Fill out the issue and pull request templates
-  completely. Please don't delete them or remove sections.
-
-### What we do not allow
-
-* **Agent-driven contributions.** AI agents may not open pull requests or
-  issues, or communicate with us directly. A human must open and manage every
-  contribution.
-* **Training on our project.** Do not use our repositories, issues, or reviews
-  to train AI agents or models.
-
-### How we respond
-
-* If you delete our issue or pull request templates, we will close the pull
-  request immediately.
-* If a pull request doesn't link to an open issue, we will close it and ask you
-  to open an issue first.
-* If you open multiple pull requests at once, we will close all but the oldest.
-* If we suspect agent-driven contributions or use of our project to train
-  agents, we may block the account without warning.
-
-This policy is based on the
-[Human Voice policy, version 1.0.0](https://ai-policy.dev/policies/human-voice/1.0.0)
-from 2026-09-23. Read more about this and other AI contribution policies on
-[ai-policy.dev](https://ai-policy.dev/).
-
-
-## Help improve the All Contributors documentation!
-
-- Improve these pages, for example by fixing a mistake, clarifying an explanation or adding something that was missing. [Improve the documentation](/en/project/contributing/documentation) explains how to do it and how to preview your changes.
-- Translate the pages into your language with Crowdin, which doesn't require you to know Git. [Translate the documentation](/en/project/contributing/translations) explains the steps.
-- Fix a bug or add a feature to the app or the CLI. Each of them has its own repository, and [Maintaining the app](/en/project/maintaining/app) and [Maintaining the CLI](/en/project/maintaining/cli) explain how to run and test them.
-- Report a problem or suggest an idea by opening an issue in the repository that it belongs to. [Repositories](/en/project/about/repositories) tells you which one that is.
-- Review pull requests, answer questions in issues, or help organize the project. These are contributions too, and you can be recognized for them.
+- **Improve the documentation.** Fix a mistake, clarify an explanation or add something that's missing. [Improve the documentation](/en/project/contributing/documentation) explains how, and how to preview your changes.
+- **Translate our website** into your preferred language with Crowdin. You don't need to know Git. Machine translation is fine, as long as you review the translations before they are submitted to us. [Translate the documentation](/en/project/contributing/translations) explains the steps.
+- **Fix a bug or add a feature** in the app or the CLI. Each has its own repository. [Maintain the app](/en/project/maintaining/app) and [Maintain the CLI](/en/project/maintaining/cli) explain how to run and test them.
+- **Report a problem or suggest an idea** by opening an issue in the repository it belongs to. [Repositories](/en/project/about/repositories) tells you which one.
+- **Review pull requests, answer questions in issues or help organize the project.** These are contributions too, and you can be recognized for them.
 
 If you aren't sure where something belongs, open an issue in the [documentation repository](https://github.com/all-contributors/allcontributors.org/issues) and describe what you have in mind.
 
@@ -98,13 +27,69 @@ If you aren't sure where something belongs, open an issue in the [documentation 
 
 ## Open a pull request
 
-Whichever repository you work in, the process is the same. Fork the repository, create a branch for your change, commit it and open a pull request against the default branch. A pull request from a branch in your own fork is how every change reaches the project, except automated updates such as dependency bumps and the pull requests that the app opens to add contributors.
+The process to contribute to our project is the same in every repository:
 
-Keep the pull request focused on one change, and link the issue it relates to if there is one. For larger changes, open an issue first and discuss the design there, so that you don't spend time on something the maintainers would want to approach differently. The [maintainer processes](/en/project/maintaining/processes) describe what happens to your pull request after you open it.
+1. Fork the repository and create a branch for your change.
+2. Commit your changes.
+3. Open a pull request against the default branch.
+
+Keep the pull request focused on one change and link the issue it addresses. For larger changes, agree on the design in the issue first, so you don't spend time on something the maintainers would approach differently. The [maintainer processes](/en/project/maintaining/processes) describe what happens after you open it.
+
+## AI contribution policy
+
+:::note[tl;dr]
+
+- Use AI tools to write code, improve docs or explore ideas.
+- Understand your contribution and be able to explain it in your own words.
+- Write issues, pull request descriptions and comments in your own voice. You can use AI to proofread or translate, as long as the message is yours. Machine-translated documentation is fine if a human reviews it first.
+- Keep contributions small, focused and tied to an open issue.
+
+Please don't:
+
+- Let an AI agent open issues or pull requests, or post comments, for you.
+- Point AI agents at our project to train or test them.
+- Delete or overwrite our issue and pull request templates.
+
+:::
+
+We welcome the thoughtful use of AI tools. We have found that low-quality AI-generated content takes maintainers much longer to read and respond to than it took to produce. The principles below keep reviews sustainable.
+
+This policy below is based on the [Human Voice policy, version 1.0.0](https://ai-policy.dev/policies/human-voice/1.0.0) from 2026-09-23. Read more about this and other AI contribution policies on [ai-policy.dev](https://ai-policy.dev/).
+
+### 1. Understand what you submit
+
+Many of us use AI in our open source work, and we support using it to understand our projects, generate code and docs, and explore ideas. However, you are responsible for everything you submit. Before you open an issue or pull request, make sure you can:
+
+- Explain what your change does and why it's needed.
+- Answer reviewers' questions without going back to the AI tool.
+- Confirm that you ran and tested the change yourself.
+
+Contributions should reflect your own reasoning and problem solving.
+
+### 2. Keep contributions scoped, focused and easy to review
+
+AI tools can generate code and tests much faster than maintainers can review them. To keep reviews sustainable:
+
+- **Start with an issue.** Every pull request must address an open issue. If one doesn't exist, open it first and wait for a maintainer to respond before you start work. The exception is a tiny fix, such as a typo, a broken link or a small wording change. For those, open a pull request directly and write "No issue needed: tiny fix" in the issue field of the template.
+- **Scope tightly.** Each pull request should do one thing, so it's easy to review and merge.
+- **Use our templates.** Fill out the issue and pull request templates completely. Don't delete them or remove sections.
+
+:::note[First Time Contributors]
+If this is your first contribution, start small: open one issue and submit one pull request for it.
+:::
+
+### How we respond
+
+- If you delete our issue or pull request templates, we will close the pull request.
+- If a pull request isn't a tiny fix and doesn't link to an open issue, we will ask you to open one first.
+- If we see a pattern of low-quality contributions that appears to be agent-driven, or use of our project to train or test agents, we may block the account.
+- If you think we got it wrong, please jump on our [Discord server](https://discord.gg/ys8zDBkSV) and let us know.
 
 ## Write your commit messages
 
-The projects use [Conventional Commits](https://www.conventionalcommits.org/) for pull request titles and commit messages. Maintainers squash a pull request into one commit when they merge it, and tools build changelogs and releases from those commit messages. A message has a type, an optional scope and a short description:
+The projects use [Conventional Commits](https://www.conventionalcommits.org/) for pull request titles and commit messages. Maintainers squash a pull request into one commit when they merge it, and tools build changelogs and releases from those messages.
+
+A message has a type, an optional scope and a short description:
 
 ```none
 fix(parser): handle empty strings correctly
@@ -112,8 +97,16 @@ docs: update the installation instructions
 feat(api): add support for custom headers
 ```
 
-If you would rather be guided, run `pnpm commit` in this repository, or `npm run commit` in the CLI repository, and answer the questions it asks.
+Use one of these types: `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore` or `revert`.
+
+:::note[Commit Messages on Pull Requests]
+Your pull request title becomes the commit message when we merge, so it must follow the same format.
+:::
+
+### Use the commit helper
+
+If you work on the app or CLI, run `pnpm commit` and answer the prompts to build a valid message. You don't need it for documentation or translation changes. You can write the message by hand.
 
 ## Add yourself as a contributor
 
-Everyone who helps is recognized in the contributors table of the repository they worked on. Maintainers add you after they merge your pull request, and you can also ask for it yourself by commenting `@all-contributors please add @your-username for doc` on the issue or pull request, replacing `doc` with the type that fits. See [Add contributors](/en/app/guides/usage) for the details.
+Everyone who helps is recognized in the contributors table of the repository they worked on. Maintainers add you after they merge your pull request. You can also ask for it yourself by commenting `@all-contributors please add @your-username for doc` on the issue or pull request, replacing `doc` with the type that fits. See [Add contributors](/en/app/guides/usage) for the details.
