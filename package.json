@@ -63,7 +63,7 @@
     "eslint-plugin-jsonc": "3.4.2",
     "eslint-plugin-package-json": "1.14.0",
     "eslint-plugin-perfectionist": "5.14.0",
-    "eslint-plugin-yml": "3.10.0",
+    "eslint-plugin-yml": "3.10.1",
     "git-cz": "4.9.0",
     "jiti": "2.7.0",
     "lint-staged": "17.6.2",
