@@ -22,21 +22,6 @@ jobs:
       - uses: $/.github/actions/setup
         with:
           skip-checkout: true
-      - name: Sync translations
-        # Only build with translations on push to main
-        if: ${{ github.event_name == 'push' && github.ref_name == 'main' }}
-        uses: crowdin/github-action@d651c77756acbe11a31d77a6fb79d8a239e1e05a # v3.6.0
-        with:
-          upload_sources: true
-          upload_translations: false
-          download_translations: true
-          download_translations_args: -l ar -l bn -l de -l es-ES -l fr -l hi -l id -l ja -l ko -l nl -l pl -l pt-BR -l ro -l ru -l zh-CN -l tr
-          crowdin_branch_name: main
-          push_translations: false
-          create_pull_request: false
-        env:
-          CROWDIN_PROJECT_ID: ${{ secrets.CROWDIN_PROJECT_ID }}
-          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
       - name: Build website
         run: |
           pnpm run build
