@@ -55,7 +55,9 @@ The `WelcomeBot` workflow greets people who open their first pull request. The `
 
 ## Hosting and updates
 
-The site is deployed with Netlify. `netlify.toml` sets the build command to `./netlify_build.sh`, which downloads the translations when it runs for the production deployment and then builds the site, and it publishes the `dist` folder. The Node.js version for the build comes from `.nvmrc`. The same file keeps the rule for `/docs/*`, which sends addresses from when the site was served under `/docs/` to the matching page at the root.
+The site is deployed with Netlify. `netlify.toml` sets the build command to `pnpm build` and publishes the output in the `dist` folder.
+The Node.js version for the build comes from `.nvmrc`.
+The same file keeps the rule for `/docs/*`, which sends addresses from when the site was served under `/docs/` to the matching page at the root.
 
 Dependency updates come from [Renovate](https://docs.renovatebot.com/), configured in `.github/renovate.json`. Astro, Starlight and the Starlight plugins are grouped, so they update together.
 
