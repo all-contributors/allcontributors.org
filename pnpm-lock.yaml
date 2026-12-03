@@ -235,8 +235,8 @@ importers:
         version: 5.2.0
     devDependencies:
       '@crowdin/cli':
-        specifier: 5.6.0
-        version: 5.6.0
+        specifier: 5.6.1
+        version: 5.6.1
       '@eslint/js':
         specifier: 10.0.1
         version: 10.0.1(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))
@@ -633,52 +633,52 @@ packages:
     resolution: {integrity: sha512-3tg5Ea8vNvA1a1oBoyTcRXNJwVWZec9LBxud8XYmljNeYtya2ZToaGUyFlAfctiHIHDmf1Ijq5F8zXmnEY9r2w==}
     engines: {node: '>=22.12.0'}
 
-  '@crowdin/cli-darwin-arm64@5.6.0':
-    resolution: {integrity: sha512-Q0yW2bxfXunlhSwsmP4DG/X8bcy9386JWtZzsbaesCVN5W9tO7l1rMe6U7SnTOIEZsFO9fVEkGxVKAbgJGTrIA==}
+  '@crowdin/cli-darwin-arm64@5.6.1':
+    resolution: {integrity: sha512-ytiWlzWC1q5SxxFpSJefxcpmXWv4jqIvJMV+o4Bqjr77NCRXOrZtyv1eryfcLbVHGCSfhUK8yx7NqLBbYZEi3g==}
     cpu: [arm64]
     os: [darwin]
 
-  '@crowdin/cli-darwin-x64@5.6.0':
-    resolution: {integrity: sha512-w07xbIKub72alYGs3xWs23EDc/Van7blQtpli1K3eFYnI7sa9slkCU//6xfe7vNNdNzM9haDs5klHZWEZTfLXg==}
+  '@crowdin/cli-darwin-x64@5.6.1':
+    resolution: {integrity: sha512-CuTs7WKgEP3S3GDt2OGmmHUj6Vm6m6d+Z1SeyIdM0CSk2K6/ygR9t0NKw5wIkkmCRaf0mEeJaAKVd0zoi8d+uA==}
     cpu: [x64]
     os: [darwin]
 
-  '@crowdin/cli-linux-arm64-musl@5.6.0':
-    resolution: {integrity: sha512-fgS1H0hhsA/tJ32pypBnHsR8Ws/OValBpZxYopKaHUM7a/QsVhRIqY0POUa4vR4J7bya6vLdl5iOgdxC8ORntQ==}
+  '@crowdin/cli-linux-arm64-musl@5.6.1':
+    resolution: {integrity: sha512-Ltew8jmDhlOjZwMaV/YeV3pNH7YcpQHEVfTCJww4ZjtkozNyCrHVEc1Y/8Vg+WgbcIr0LSOBYGQZfwpCiqmBNQ==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@crowdin/cli-linux-arm64@5.6.0':
-    resolution: {integrity: sha512-v8bEx+e7WtTjETWNwFRPvqVrC4wBsNw3UCP8mV7sIv95MDdVZ9iNAwQHZ3s7OsbWydpMLTyu8eSO6GmGY8lJ2A==}
+  '@crowdin/cli-linux-arm64@5.6.1':
+    resolution: {integrity: sha512-9Z3Rst4C+RN8pOJ3He0dsuvukzRjTByBIVubyTrtoBZpQhASjNFI1I4xeHHCFJTozokS2cQHRAaoD/0yLj8eFQ==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@crowdin/cli-linux-x64-musl@5.6.0':
-    resolution: {integrity: sha512-ryxKW59lG7hAt6S+Ktwvd9xFAyvX/DwusSx31c8zaIJi/065O+KeMTCtXk/f36eyrXjVFCDPMCybRxKirN58vA==}
+  '@crowdin/cli-linux-x64-musl@5.6.1':
+    resolution: {integrity: sha512-/wBfNJmQA419dQL2LLbWBy/WsBmwOv4ulkZSTavBj5BT3rebGMr6xQdFxtFo1AWOHe5Ku0pCZ7bI4T0xrdzK/g==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@crowdin/cli-linux-x64@5.6.0':
-    resolution: {integrity: sha512-+MMcqzfy7szG6idL0mbSYmSmo3zlrw5Kj+Me3ToF+mHWRYV7ZuPYFyyJ7d/+nhcThB5aKX9OBNKVTE6YAojKIA==}
+  '@crowdin/cli-linux-x64@5.6.1':
+    resolution: {integrity: sha512-0LLBchFfQsoBu4jv00D9bWujsh2N14hPPy1N0hu2JsfWeHXbHPG3PpP6jcxdY52UVJ0XYZO7q9D4S5O7rU/Nkg==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@crowdin/cli-win32-arm64@5.6.0':
-    resolution: {integrity: sha512-edv+rk+Aqd3jxZxt2H/E8rssMLqk6W4jImXi/iRood+rVENFuWVZjUfNLCOEWmgEtwHHgS0GaCvr0/SVFBxtOQ==}
+  '@crowdin/cli-win32-arm64@5.6.1':
+    resolution: {integrity: sha512-obdt7IGfuyW5YMp4mZWHi377el37SIKAD0VhzB6/QKsA50gewwvvdBoSXlMrRbpBw9NwMIhXS1gVBy9yobhH3g==}
     cpu: [arm64]
     os: [win32]
 
-  '@crowdin/cli-win32-x64@5.6.0':
-    resolution: {integrity: sha512-gG858xeLxNNefubHsZYD1g5UyK07eeJKRY/gc17emc7QktbVE1Dc36531RvWG4v5GSTm7eZDBO/4yVX0nZ9+YA==}
+  '@crowdin/cli-win32-x64@5.6.1':
+    resolution: {integrity: sha512-Mnu6IYUayL78U/MPPA6NJ0adnVDGZnDa7Zipxzf7sz2QPh/nM2MkEHOX0Ikt7NF53jUhWITvMPTa966omhSh8g==}
     cpu: [x64]
     os: [win32]
 
-  '@crowdin/cli@5.6.0':
-    resolution: {integrity: sha512-Ia3G5Cr2CsZMcyfM8lplxPADqi6mDn2T0mve62SNNln6cFICgkrOkiVGj6uOrn/uRI2SoIZsER+8i0bwdwC5HQ==}
+  '@crowdin/cli@5.6.1':
+    resolution: {integrity: sha512-eAZ0LRwIAhtg/lVd+nqPNwKj9TUsvXR6tYaxWUb7NcjTvcudVSOy19D8yvsqXpa45EcWIs0KaIWjRLRKxKbQYw==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -4050,40 +4050,40 @@ snapshots:
       picocolors: 1.1.1
     optional: true
 
-  '@crowdin/cli-darwin-arm64@5.6.0':
+  '@crowdin/cli-darwin-arm64@5.6.1':
     optional: true
 
-  '@crowdin/cli-darwin-x64@5.6.0':
+  '@crowdin/cli-darwin-x64@5.6.1':
     optional: true
 
-  '@crowdin/cli-linux-arm64-musl@5.6.0':
+  '@crowdin/cli-linux-arm64-musl@5.6.1':
     optional: true
 
-  '@crowdin/cli-linux-arm64@5.6.0':
+  '@crowdin/cli-linux-arm64@5.6.1':
     optional: true
 
-  '@crowdin/cli-linux-x64-musl@5.6.0':
+  '@crowdin/cli-linux-x64-musl@5.6.1':
     optional: true
 
-  '@crowdin/cli-linux-x64@5.6.0':
+  '@crowdin/cli-linux-x64@5.6.1':
     optional: true
 
-  '@crowdin/cli-win32-arm64@5.6.0':
+  '@crowdin/cli-win32-arm64@5.6.1':
     optional: true
 
-  '@crowdin/cli-win32-x64@5.6.0':
+  '@crowdin/cli-win32-x64@5.6.1':
     optional: true
 
-  '@crowdin/cli@5.6.0':
+  '@crowdin/cli@5.6.1':
     optionalDependencies:
-      '@crowdin/cli-darwin-arm64': 5.6.0
-      '@crowdin/cli-darwin-x64': 5.6.0
-      '@crowdin/cli-linux-arm64': 5.6.0
-      '@crowdin/cli-linux-arm64-musl': 5.6.0
-      '@crowdin/cli-linux-x64': 5.6.0
-      '@crowdin/cli-linux-x64-musl': 5.6.0
-      '@crowdin/cli-win32-arm64': 5.6.0
-      '@crowdin/cli-win32-x64': 5.6.0
+      '@crowdin/cli-darwin-arm64': 5.6.1
+      '@crowdin/cli-darwin-x64': 5.6.1
+      '@crowdin/cli-linux-arm64': 5.6.1
+      '@crowdin/cli-linux-arm64-musl': 5.6.1
+      '@crowdin/cli-linux-x64': 5.6.1
+      '@crowdin/cli-linux-x64-musl': 5.6.1
+      '@crowdin/cli-win32-arm64': 5.6.1
+      '@crowdin/cli-win32-x64': 5.6.1
 
   '@ctrl/tinycolor@4.3.2': {}
 
