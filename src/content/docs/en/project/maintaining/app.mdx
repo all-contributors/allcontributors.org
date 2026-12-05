@@ -101,7 +101,7 @@ The `CI` workflow runs on every pull request and on every push to `main`. It che
 
 ## Release and deploy
 
-The `Release` workflow runs [semantic-release](https://github.com/semantic-release/semantic-release) on every push to `main`. It derives the version and the release notes from the commit messages, which is why the [commit messages](/en/project/contributing/guidelines#write-your-commit-messages) follow Conventional Commits. The package is marked private, so it isn't published to npm. Pull requests merge into `main`, and a CI step then fast-forwards `master`, which is the branch that gets published.
+The `Release` workflow runs [semantic-release](https://github.com/semantic-release/semantic-release) on every push to `main`. It derives the version and the release notes from the commit messages, which is why the [commit messages](/en/project/contributing/guidelines#write-your-commit-messages) follow Conventional Commits. The package is marked private, so it isn't published to npm. Pull requests merge into `main`, and a CI step then fast-forwards `master`, which is the branch that currently triggers deployment to Vercel.
 
 The production app runs on Vercel, with `api/github/webhooks.js` as the function that receives webhooks. The settings of that deployment, such as the environment variables with the app's credentials, are kept in the hosting account and not in the repository.
 
