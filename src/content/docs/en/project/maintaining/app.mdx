@@ -75,8 +75,8 @@ To try a change, you run the app on your machine and connect it to a GitHub App 
    Install the dependencies and start the server:
 
    ```sh
-   npm install
-   npm start
+   pnpm install
+   pnpm start
    ```
 
 6. Ask for a contributor
@@ -92,14 +92,16 @@ If you don't want to use smee, you can post a saved delivery to the local server
 The tests use [Vitest](https://vitest.dev/). The integration tests replay a comment against a mocked GitHub API with `nock`, using the payloads in `test/fixtures` and snapshots of the requests the app makes. The unit tests cover the parser, the configuration and the helpers.
 
 ```sh
-npm test
+pnpm test
 ```
 
-The command also writes a coverage report. `npm run lint` checks the formatting with Prettier. The `Test` workflow runs the tests with Node.js 22 on every push to `main` and on every pull request, and uploads the coverage to Codecov. The `engines` field of `package.json` asks for Node.js 24.
+In a terminal, `pnpm test` starts Vitest in watch mode. Run `pnpm test:coverage` to also write a coverage report. `pnpm lint` checks the code with ESLint, and `pnpm format` formats it with [oxfmt](https://oxc.rs/docs/guide/usage/formatter).
+
+The `CI` workflow runs on every pull request and on every push to `main`. It checks for duplicate dependencies, checks the formatting, runs ESLint, and runs the tests with coverage, which it uploads to Codecov. It uses Node.js 24, the version the `engines` field of `package.json` asks for.
 
 ## Release and deploy
 
-The `Release` workflow runs [semantic-release](https://github.com/semantic-release/semantic-release) on every push to `main`. It derives the version and the release notes from the commit messages, which is why the [commit messages](/en/project/contributing/guidelines#write-your-commit-messages) follow Conventional Commits. The package is marked private, so it isn't published to npm.
+The `Release` workflow runs [semantic-release](https://github.com/semantic-release/semantic-release) on every push to `main`. It derives the version and the release notes from the commit messages, which is why the [commit messages](/en/project/contributing/guidelines#write-your-commit-messages) follow Conventional Commits. The package is marked private, so it isn't published to npm. Pull requests merge into `main`, and a CI step then fast-forwards `master`, which is the branch that gets published.
 
 The production app runs on Vercel, with `api/github/webhooks.js` as the function that receives webhooks. The settings of that deployment, such as the environment variables with the app's credentials, are kept in the hosting account and not in the repository.
 
