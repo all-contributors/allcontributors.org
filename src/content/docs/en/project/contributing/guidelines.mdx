@@ -7,13 +7,13 @@ sidebar:
 
 import GitHubBadges from '@/components/GitHubBadges.astro';
 
-All Contributors is maintained by volunteers. We welcome contributions from everyone, whether it's fixing a typo, reviewing a feature, addressing a bug or contributing to [translating these pages into another language](/en/project/contributing/translations). This page explains how to contribute and what we expect.
+All Contributors is maintained by volunteers. We welcome contributions from everyone, whether it's fixing a typo, reviewing a feature, addressing a bug or [translating these pages into another language](/en/project/contributing/translations). This page explains how to contribute and what we expect.
 
 Everyone who contributes is expected to follow our [code of conduct](/en/project/contributing/code-of-conduct).
 
 ## How you can help
 
-We welcome and accept all different types of contributions. Pick the contribution types that best fits your interests and skills:
+We welcome all types of contributions. Pick the ones that best fit your interests and skills:
 
 - **Improve the documentation.** Fix a mistake, clarify an explanation or add something that's missing. [Improve the documentation](/en/project/contributing/documentation) explains how, and how to preview your changes.
 - **Translate our website** into your preferred language with Crowdin. You don't need to know Git. Machine translation is fine, as long as you review the translations before they are submitted to us. [Translate the documentation](/en/project/contributing/translations) explains the steps.
@@ -44,16 +44,17 @@ You can run the same checks locally before you commit and push your changes to y
 ## AI contribution policy
 
 :::note[tl;dr]
-Use AI if it helps you contribute thoughtfully but we require you to
+Use AI if it helps you contribute thoughtfully, but we require you to:
 
-- understand and review any code of text that you submit
-- communicate with us in your own voice and
-- keep each pull request small and scoped to an open issue.
-  :::
+- Understand and review any code or text that you submit.
+- Communicate with us in your own voice.
+- Keep each pull request small and scoped to an open issue.
+
+:::
 
 We welcome the thoughtful use of AI tools. We have found that low-quality AI-generated content takes maintainers much longer to read and respond to than it took to produce. The principles below keep reviews sustainable.
 
-This policy below is based on the [Human Voice policy, version 1.0.0](https://ai-policy.dev/policies/human-voice/1.0.0) from 2026-09-23. Read more about this and other AI contribution policies on [ai-policy.dev](https://ai-policy.dev/).
+The policy below is based on the [Human Voice policy, version 1.0.0](https://ai-policy.dev/policies/human-voice/1.0.0) from 2026-09-23. Read more about this and other AI contribution policies on [ai-policy.dev](https://ai-policy.dev/).
 
 ### Understand what you submit
 
@@ -69,7 +70,7 @@ Contributions should reflect your own reasoning and problem solving.
 
 Write issues, pull request descriptions and comments yourself. You can use AI to proofread or translate them, as long as the message is yours.
 
-- **Agent-opened pull requests.** If an agent opens a pull request for you, open it as a draft. Review the changes and rewrite the description in your own words before you mark it ready for review.
+- **Agent-opened pull requests.** If an agent opens a pull request for you, have it open the pull request as a draft. Review the changes and rewrite the description in your own words before you mark it ready for review.
 - **Review before you post.** Don't let an agent open issues or pull requests, or post comments, for you without carefully reviewing the text first.
 - **No agent training or testing.** Don't point AI agents at our project to train or test them.
 
@@ -81,20 +82,20 @@ AI tools can generate code and tests much faster than maintainers can review the
 - **Scope tightly.** Each pull request should do one thing, so it's easy to review and merge.
 - **Use our templates.** Fill out the issue and pull request templates completely. Don't delete them or remove sections.
 
-:::note[First Time Contributors]
+:::note[First-time contributors]
 If this is your first contribution, start small: open one issue and submit one pull request for it.
 :::
 
 ### How we respond
 
-- If you delete our issue or pull request templates, we will close the pull request.
+- If you delete our issue or pull request template, we will close the issue or pull request.
 - If a pull request isn't a tiny fix and doesn't link to an open issue, we will ask you to open one first.
 - If we see a pattern of low-quality contributions that appears to be agent-driven, or use of our project to train or test agents, we may block the account.
-- If you think we got it wrong, please jump on our [Discord server](https://discord.gg/ys8zDBkSV) and let us know.
+- If you think we got it wrong, please jump on our [Discord server](https://discord.gg/fEbzBn5kTr) and let us know.
 
 ## Write your commit messages
 
-The projects use [Conventional Commits](https://www.conventionalcommits.org/) for pull request titles and commit messages. Maintainers squash a pull request into one commit when they merge it, and tools build changelogs and releases from those messages.
+Our projects use [Conventional Commits](https://www.conventionalcommits.org/) for pull request titles and commit messages. Maintainers squash a pull request into one commit when they merge it, and tools build changelogs and releases from those messages.
 
 A message has a type, an optional scope and a short description:
 
@@ -106,14 +107,14 @@ feat(api): add support for custom headers
 
 Use one of these types: `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore` or `revert`.
 
-:::note[Commit Messages on Pull Requests]
+:::note[Pull request titles are commit messages]
 Your pull request title becomes the commit message when we merge, so it must follow the same format.
 :::
 
 ### Use the commit helper
 
-If you work on the app or CLI, run `pnpm commit` and answer the prompts to build a valid message. You don't need it for documentation or translation changes. You can write the message by hand.
+If you work on the app or CLI, run `pnpm commit` and answer the prompts to build a valid message. The helper is optional, and you don't need it for documentation or translation changes. You can also write the message by hand.
 
 ## How you are added as a contributor
 
-We have setup the [all-contributors auto-action](https://github.com/JoshuaKGoldberg/all-contributors-auto-action) in our repos which automagically adds contributors to the contributor file. You can also call the bot yourself in an issue or pull request by commenting `@all-contributors please add @your-username for doc` on the issue or pull request, replacing `doc` with the type that fits. See [Add contributors](/en/app/guides/usage) for the details.
+We have set up the [all-contributors auto-action](https://github.com/JoshuaKGoldberg/all-contributors-auto-action) in our repositories, which automatically adds contributors to the contributors file. You can also call the bot yourself by commenting `@all-contributors please add @your-username for doc` on an issue or pull request, replacing `doc` with the type that fits. See [Add contributors](/en/app/guides/usage) for the details.
