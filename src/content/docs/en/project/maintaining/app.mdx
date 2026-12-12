@@ -56,7 +56,6 @@ Otherwise, the app goes through these steps for each username in the comment:
 3. **Look up the contributor on GitHub.** If the username doesn't exist, the app replies with an error. If the person already has every contribution requested, the app says so and moves on to the next person.
 4. **Update the files and open a pull request.** The app adds the contributions, regenerates every file listed under `files` in the configuration, and commits the changes to the branch. Then it opens a pull request against your default branch, or links to the one that's already open.
 
-
 At the end, the app posts a single reply to the comment, with one line for each person, such as a link to the pull request.
 
 If something fails along the way, the app still posts that reply, and it tries to explain what went wrong:
