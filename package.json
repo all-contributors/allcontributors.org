@@ -37,7 +37,7 @@
     }
   },
   "dependencies": {
-    "@astrojs/markdown-satteri": "^0.4.7",
+    "@astrojs/markdown-satteri": "^0.5.0",
     "@astrojs/sitemap": "^3.7.4",
     "@astrojs/starlight": "^0.43.0",
     "@fontsource-variable/atkinson-hyperlegible-next": "^5.2.4",
