@@ -244,8 +244,8 @@ importers:
         specifier: 9.0.0
         version: 9.0.0(supports-color@10.2.2)
       commitizen:
-        specifier: 6.0.0
-        version: 6.0.0(@types/node@26.6.11)
+        specifier: 6.0.1
+        version: 6.0.1(@types/node@26.6.11)
       cz-conventional-changelog:
         specifier: 6.1.2
         version: 6.1.2(@types/node@26.6.11)(typescript@6.0.3)
@@ -1756,8 +1756,8 @@ packages:
     resolution: {integrity: sha512-OkTL9umf+He2DZkUq8f8J9of7yL6RJKI24dVITBmNfZBmri9zYZQrKkuXiKhyfPSu8tUhnVBB1iKXevvnlR4Ww==}
     engines: {node: '>= 12'}
 
-  commitizen@6.0.0:
-    resolution: {integrity: sha512-C0bxR+WmbXfWXVLrSsRPrGiG9u/VB4srQQIl50LSitBtO2pWyLbfDv6Gi030/DXCnQ/ZGZ4GtGCdSmblUhkRMQ==}
+  commitizen@6.0.1:
+    resolution: {integrity: sha512-OduXb4IVZ164sfg+CsXVRmB2/xBLB7cbubrKPUf/i850GIkBv6c/bcA+xlM8uylXXeGSxnWCperM+qsatsNCYA==}
     engines: {node: ^22.23.5 || ^24.22.3 || >=26.13.1}
     hasBin: true
 
@@ -4983,7 +4983,7 @@ snapshots:
 
   commander@8.3.0: {}
 
-  commitizen@6.0.0(@types/node@26.6.11):
+  commitizen@6.0.1(@types/node@26.6.11):
     dependencies:
       '@commitizen/config': 1.0.1
       cachedir: 2.4.0
