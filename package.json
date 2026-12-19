@@ -62,7 +62,7 @@
     "cz-conventional-changelog": "6.1.3",
     "eslint": "10.17.0",
     "eslint-plugin-jsonc": "3.4.2",
-    "eslint-plugin-package-json": "1.15.0",
+    "eslint-plugin-package-json": "1.15.1",
     "eslint-plugin-perfectionist": "5.14.0",
     "eslint-plugin-yml": "3.10.1",
     "git-cz": "4.9.0",
