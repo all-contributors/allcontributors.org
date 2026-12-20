@@ -73,5 +73,5 @@
     "typescript": "6.0.3",
     "typescript-eslint": "8.76.0"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.30.0"
 }
