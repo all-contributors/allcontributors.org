@@ -58,7 +58,7 @@
   "devDependencies": {
     "@crowdin/cli": "5.6.1",
     "@eslint/js": "10.0.1",
-    "@eslint/markdown": "9.0.0",
+    "@eslint/markdown": "9.1.0",
     "@vitest/eslint-plugin": "1.6.28",
     "commitizen": "6.1.0",
     "cz-conventional-changelog": "6.1.3",
