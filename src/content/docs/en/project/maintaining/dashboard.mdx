@@ -36,7 +36,7 @@ Two workflows in the repository run on a schedule, and each can also be started 
 
 The statistics workflow needs the App ID and a private key of the All Contributors GitHub App, which are stored as the repository secrets `APP_ID` and `APP_PRIVATE_KEY`. Only maintainers can create a private key from the app. The app can have several keys at once, so check with the other maintainers before you create or delete one.
 
-Branch protection blocks direct pushes to `main`, so both workflows push their commits as a second GitHub App, `a-c-slater`, which is allowed to bypass it. Its credentials are the organization variable `RELEASEBOT_APP_CLIENT_ID` and the organization secret `RELEASEBOT_APP_PRIVATE_KEY`.
+Branch protection blocks direct pushes to `main`, so both workflows push their commits using a GitHub App.
 
 ## How the dashboard is published
 
