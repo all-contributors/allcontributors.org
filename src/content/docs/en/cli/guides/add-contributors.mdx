@@ -34,14 +34,26 @@ If you only call `all-contributors add` and leave out the username, the contribu
 
 The contribution types are a list that you move through with the arrow keys and select with the space bar. When you run `all-contributors` without any command, a menu lets you choose between adding a contributor, regenerating the list and checking for missing contributors.
 
-## Change an existing contributor
+## Add contribution types for an existing contributor
 
-Adding someone who is already in the list updates their entry, and the match on the username ignores capitalization. There are two cases:
+If the contributor is already in your list, the `add` command keeps the contribution types they have and allows you to add any new ones. For example, if `jane` is already credited for `code` and `doc`, this command adds `bug` and keeps `code` and `doc`:
 
-- If you list a contribution they don't have yet, the CLI adds it and keeps the others.
-- If you list fewer contributions than they have and at least one of them is already theirs, the CLI replaces their contributions with the ones you listed. This is how you remove a contribution: for someone credited for `code` and `doc`, `add jane code` leaves only `code`.
+```sh
+all-contributors add jane bug
+```
 
-In the interactive prompt, the contributions the person already has are selected from the start. Deselect one to remove it. The prompt refuses a selection that matches what the person already has and asks you to change something.
+Capitalization in the username doesn't matter.
+
+:::tip[Unchecking a type in the prompt doesn't remove it]
+Currently, you can uncheck a contributor's existing contribution types in the `add` prompt, but unchecking a type will **not** remove it.
+:::
+
+## Remove a contribution type from an existing contributor
+
+The `add` command doesn't remove contribution types. To remove a contribution type:
+
+1. Open `.all-contributorsrc` and delete the type from the contributor's `contributions` list.
+2. Run `all-contributors generate` to update your contributor table.
 
 ## Link a contribution to a page
 
