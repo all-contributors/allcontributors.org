@@ -22,6 +22,6 @@ jobs:
       - uses: $/.github/actions/setup
         with:
           skip-checkout: true
-      - uses: JoshuaKGoldberg/all-contributors-auto-action@7dabd11ee280eb99d9f5b5488cbff3e0f4370ec3 # v0.9.0
+      - uses: JoshuaKGoldberg/all-contributors-auto-action@376e8ec8e505aab59b729de6ee0cef70330b4370 # v0.9.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
